@@ -1,0 +1,282 @@
+{
+  "title": "Sámi teakstadoaimmaheaddji",
+  "close": "Gidde",
+  "source": "Gáldu",
+  "sources": "Gáldut",
+  "language": "Giella",
+  "languages": {
+    "eng": "Eŋgelasgiella",
+    "nor": "Dárogiella",
+    "nob": "Girjedárogiella",
+    "nno": "Ođđadárogiella",
+    "fin": "Suomagiella",
+    "swe": "Ruoŧagiella",
+    "rus": "Ruoššagiella",
+    "lat": "Láhtengiella",
+    "sme": "Davvisámegiella",
+    "sma": "Lullisámegiella",
+    "smj": "Julevsámegiella",
+    "smn": "Anársámegiella",
+    "sms": "Nuortalašgiella",
+    "sjd": "Gielddasámegiella",
+    "sje": "Bihtánsámegiella",
+    "sju": "Ubmisámegiella"
+  },
+
+  "contact": "Váldde oktavuođa",
+  "about": "Reaiddu birra",
+  "aboutP1": "Váldde áinnas oktavuođa jus háliidat veahkehit, ovttasbargat dahje jus áiggut geavahit bálvalusa prošeavttas.",
+  "aboutP2": "Dát lea geahččaladdanlágan dutkanprototyhppa. Olgguldas giellabálvalusaid olámuttolašvuohta ja doaibman sáhttet rievdat.",
+  "privacyNotice": "Teaksta maid čálát sáddejuvvo automáhtalaččat olgguldas bálvalussii čállin- ja giellaoahppodárkkisteami várás.",
+  "privacyLink": "Loga eambbo das mo du teaksta gieđahallojuvvo.",
+  "faqLink": "Dávjá jearahuvvon gažaldagat.",
+  "credits": "Teknologiija ja resurssat",
+
+  "editorPlaceholder": "Čále davvisámegillii…",
+  "editorWord": "sátni",
+  "editorWords": "sánit",
+  "editorUndo": "Gáđaš",
+  "editorRedo": "Gárvvot ođđasis",
+  "editorBold": "Buoiddis",
+  "editorItalic": "Sleairru",
+  "editorClear": "Sihko",
+
+  "editorChecking": "Dárkkisteamen…",
+  "editorChecked": "Dárkkistuvvon",
+  "editorCheckUnavailable": "Giellaoahppobálvalus ii leat olámuttos",
+  "annotationSpelling": "Čállin",
+  "annotationGrammar": "Giellaoahppa",
+  "suggestionIgnore": "Hilggo",
+  "suggestionWordInfo": "Sátnedieđut",
+
+  "sidebarCollapse": "Čiega oasi",
+  "sidebarExpand": "Čájet oasi",
+
+  "wordInfoTitle": "Sátnedieđut",
+  "wordInfoLoading": "Viežžamin sátnedieđuid…",
+  "wordInfoError": "Sátnedieđut eai leat olámuttos.",
+  "wordInfoEmpty": "Eai gávdnon sátnedieđut.",
+  "wordInfoMorphology": "Morfologiija",
+  "wordInfoAnalyses": "Analýsat",
+  "wordInfoMeanings": "Mearkkašumit",
+  "wordInfoTerminology": "Terminologiija",
+  "wordInfoRecommended": "Ávžžuhuvvon",
+  "wordInfoDefinition": "Definišuvdna",
+  "wordInfoLexicalUnavailable": "Sátnegirje- ja terminologiijadieđut eai leat olámuttos.",
+  "wordInfoNoLexicalLanguage": "Dán gillii eai gávdno sátnegirje- dahje terminologiijadieđut.",
+
+  "providerNds": "Neahttadigisánit - morfologiijabálvalus",
+  "providerSatni": "Sátni - sátnegirje- ja terminologiijabálvalus",
+  "providerDivvun": "Divvun - čállin- ja giellaoahppodárkkisteaddji",
+  "providerGemini": "Gemini - JI-veahkehuvvon konteavsttalaš árvvoštallan",
+
+  "morphNoun": "substantiiva",
+  "morphVerb": "vearba",
+  "morphAdjective": "adjektiiva",
+  "morphProperNoun": "erenoamášnamma",
+  "morphAgentNoun": "ageantanomen",
+  "morphAttributive": "attributiiva",
+  "morphIntransitive": "intransitiivvalaš",
+  "morphTransitive": "transitiivvalaš",
+
+  "morphSingular": "ovttaidlohkku",
+  "morphDual": "guvttiidlohkku",
+  "morphPlural": "máŋggaidlohkku",
+
+  "morphFirstPersonSingular": "vuosttaš persovdna ovttaidlohkku",
+  "morphSecondPersonSingular": "nubbi persovdna ovttaidlohkku",
+  "morphThirdPersonSingular": "goalmmát persovdna ovttaidlohkku",
+  "morphFirstPersonDual": "vuosttaš persovdna guvttiidlohkku",
+  "morphSecondPersonDual": "nubbi persovdna guvttiidlohkku",
+  "morphThirdPersonDual": "goalmmát persovdna guvttiidlohkku",
+  "morphFirstPersonPlural": "vuosttaš persovdna máŋggaidlohkku",
+  "morphSecondPersonPlural": "nubbi persovdna máŋggaidlohkku",
+  "morphThirdPersonPlural": "goalmmát persovdna máŋggaidlohkku",
+
+  "morphNominative": "nominatiiva",
+  "morphAccusative": "akkusatiiva",
+  "morphGenitive": "genitiiva",
+  "morphIllative": "illatiiva",
+  "morphLocative": "lokatiiva",
+  "morphComitative": "komitatiiva",
+  "morphEssive": "essiiva",
+
+  "morphIndicative": "indikatiiva",
+  "morphConditional": "konditionála",
+  "morphPotential": "potentiála",
+  "morphImperative": "imperatiiva",
+  "morphPresent": "preseansa",
+  "morphPast": "preterihtta",
+  "morphInfinitive": "infinitiiva",
+  "morphConnegative": "biehttalan hápmi",
+  "morphPresentParticiple": "preseansa partisihtta",
+  "morphPerfectParticiple": "perfeakta partisihtta",
+
+  "morphPossessiveFirstPersonSingular": "vuosttaš persovdna ovttaidlogu oamastangeažus",
+  "morphPossessiveThirdPersonSingular": "goalmmát persovdna ovttaidlogu oamastangeažus",
+  "morphCompoundSingularNominative": "goallossátni, ovttaidlohkku nominatiiva",
+  "morphCompoundSingularGenitive": "goallossátni, ovttaidlohkku genitiiva",
+  "morphFocusBa": "fokuspartihkal -ba",
+  "morphFemaleName": "nissonanamma",
+  "morphMaleName": "almmáinamma",
+
+  "contextPreviewButton": "Raba JI-árvvoštallama",
+  "contextPreviewTitle": "Konteavsttalaš árvvoštallan",
+  "contextPreviewDisclaimer": "Árvvoštallan sádde čájehuvvon teavstta olgguldas JI-bálvalussii. Ale sádde luhtolaš, persovnnalaš dahje kultuvrralaččat ráddjejuvvon teavstta. Rievdadusat eai dahkko automáhtalaččat.",
+  "contextPreviewSelected": "Válljejuvvon teaksta",
+  "contextPreviewParagraph": "Dálá gappálat",
+  "contextPreviewNoText": "Čále dahje vállje teavstta maid árvvoštallat.",
+  "contextPreviewTooLong": "Vállje eanemustá 1 000 mearkka JI-árvvoštallamii.",
+  "contextPreviewRussianNotice": "Ruoššagiel JI-čilgehusat eai vel doarjjojuvvo. Eŋgelasgiella geavahuvvo.",
+
+  "contextReviewRun": "Árvvoštala JI:in",
+  "contextReviewLoading": "Árvvoštallamin teavstta…",
+  "contextReviewApply": "Geavat divvuma",
+  "contextReviewApplyAll": "Geavat buot olámuttus divvumiid ({count})",
+  "contextReviewAllApplied": "Buot evttohuvvon divvumat leat geavahuvvon.",
+  "contextReviewCannotApply": "Dán divvuma ii sáhte automáhtalaččat sihkkarit geavahit. Rievdat teavstta gieđain.",
+  "contextReviewNoIssues": "Eai gávdnon vigit. Dát ii dáhkit ahte teaksta lea riekta.",
+  "contextReviewLocked": "JI-árvvoštallan lea giddejuvvon. Raba báikkálaš neahttalohkki sešuvnna vuos.",
+  "contextReviewLimit": "Ovddidanárvvoštallama earri lea dievvan.",
+  "contextReviewUnavailable": "Konteavsttalaš árvvoštallan ii leat dál olámuttos.",
+  "contextReviewLanguageChanged": "Geavahanlavtta giella rievddai. Árvvoštala ođđasit vai oaččut čilgehusaid válljejuvvon gillii.",
+
+  "contextPreviewGrammar": "Giellaoahppa",
+  "contextPreviewSpelling": "Čállin",
+  "contextReviewWordChoice": "Sátneválljen",
+  "contextReviewOther": "Eará",
+  "contextReviewWarning": "JI-ráhkaduvvon evttohusat sáhttet leat boastut. Dárkkis daid fuolalaččat ovdalgo barggat rievdadusaid.",
+
+  "privacy": {
+    "title": "Dieđuid gieđahallan ja priváhtavuohta",
+    "sections": [
+      {
+        "title": "Dán dutkanprototyhpa birra",
+        "paragraphs": [
+          "Elle lea neahttalohkkis doaibmi čállinbiras davvisámegiela várás. Dálá veršuvnnas sáhtát čállit ja doaimmahit teavstta, dárkkistit čállima ja giellaoahpa, geahččat sátnedieđuid ja geavahit JI-veahkehuvvon árvvoštallama jus ieš háliidat. Sága transkripšuvdna ja jorgaleapmi eai leat vel olámuttos.",
+          "Go geavahat prošeavtta iežat dihtoris, de dan Flask-aplikašuvdna doaimmaha teakstadoaimmaheaddji báikkálaččat. Muhtun doaimmat váldet goitge oktavuođa olgguldas bálvalusaide interneahta bokte."
+        ]
+      },
+      {
+        "title": "Ovdalgo čálát teavstta",
+        "paragraphs": [
+          "Teakstadoaimmaheaddji sádde automáhtalaččat rievdaduvvon teakstagappalusaid olgguldas bálvalussii čállin- ja giellaoahppodárkkisteami várás. Eará doaimmat sáddet maid teavstta dahje ovttaskas sániid olgguldas bálvalusaide go daid geavahat. Ale čále čiegus, persovnnalaš dahje kultuvrralaččat ráddjejuvvon materiála ovdalgo leat sihkkarastán ahte áššáigullevaš bálvalusat ja sin diehtogieđahallanvuogit heivejit dan atnui. Mii ávžžuhit geavahit geahččaladdamis dohkkehuvvon ovdamearkkateavsttaid mat eai sisdoala hearki dieđuid."
+        ]
+      },
+      {
+        "title": "Gii vástida báikkálaš sajáiduhttimis?",
+        "paragraphs": [
+          "Juohkehaš gii geavaha iežas báikkálaš Elle-kopiija vástida das mo dat heivehuvvo ja geavahuvvo, maiddái vejolaš olgguldas API-čoavdagiid hárrái. Olgguldas bálvalusfálliin leat iežaset ovddasvástádusat ja geavahaneavttut. Dát diehtu čilge mo dálá aplikašuvdna doaibmá, muhto ii leat ollislaš ásahusa diehtosuodjalusčilgehus."
+        ]
+      }
+    ],
+    "detailTitle": "Mo dálá aplikašuvdna gieđahallá dieđuid",
+    "details": [
+      {
+        "title": "Teakstta doaimmaheapmi ja báikkálaš vurken",
+        "paragraphs": [
+          "Du teaksta lea neahttalohkki teakstadoaimmaheaddjis dan botta go barggat. Dálá veršuvnnas eai leat geavaheaddjekontot, dokumeanttaid sádden bálvái iige dokumeanttaid balvavurken. Aplikašuvdna vurke válljejuvvon geavahanlavtta giela ja Sátnedieđuid válljejuvvon giela neahttalohkki báikkálaš vurkemii, muhto ii vurke dohko du dokumeantta teavstta.",
+          "Neahttalohkki, ovddidanreaiddut ja báikkálaš bálvá sáhttet ráhkadit eará dieđuid, dego beassan- ja meattáhusloggaid. Siiddu gidden ii dárbbaš mearkkašit ahte neahttalohkki, dihtor dahje olgguldas bálvalusat sihkkošit buot vurkejuvvon dieđuid."
+        ]
+      },
+      {
+        "title": "Automáhtalaš čállin- ja giellaoahppodárkkisteapmi",
+        "paragraphs": [
+          "Go doaimmahat teavstta, Elle sádde automáhtalaččat rievdaduvvon teakstagappalusaid báikkálaš Flask-bálvvá bokte Divvun olgguldas čállin- ja giellaoahppodárkkistanbálvalussii. Go joatkkát čállima, de stuorra oassi dokumeanttas sáhttá áiggi mielde sáddejuvvot dárkkisteapmái. Maŋemus dárkkistanbohtosiid sáhttá maid gaskaboddosaččat vurket neahttalohkki muitui."
+        ]
+      },
+      {
+        "title": "Sátnedieđut",
+        "paragraphs": [
+          "Go dutkat sáni dahje evttohuvvon divvuma, Elle váldá oktavuođa Neahttadigisánit (NDS) ja Sátni bálvalusaide báikkálaš duogášosi bokte. Dát bálvalusat addet earret eará morfologiijaanalysaid, sátnegirjemearkkašumiid ja terminologiijadieđuid."
+        ]
+      },
+      {
+        "title": "JI-veahkehuvvon konteavsttalaš árvvoštallan",
+        "paragraphs": [
+          "JI-árvvoštallan lea eaktodáhtolaš ja álggahuvvo dušše go válljet «Árvvoštala JI:in». Dan geavaheapmi gáibida ahte leat rahpan báikkálaš ovddidanbeassama ja heivehan Gemini API-čoavdaga. Dálá veršuvdna sádde válljejuvvon teavstta dahje gappalusa Google Gemini API:ii ovttas áššáigullevaš gielladieđuiguin mat leat čohkkejuvvon Divvun ja NDS bálvalusain.",
+          "JI-ráhkaduvvon evttohusat eai álo leat riekta. Teakstadoaimmaheaddji čájeha evttohuvvon divvumiid du árvvoštallama várás iige geavat daid almmá du dohkkeheami haga. Gemini API-gohččumat sáhttet maid máksit, dan mielde makkár kontu ja máksinásahusat dus leat."
+        ]
+      },
+      {
+        "title": "Olgguldas resurssat ja dieđuid vurken",
+        "paragraphs": [
+          "Elle viežžá maid muhtun geavahanlavtta resurssaid olgguldas neahttasiidduin, earret eará esm.sh, Google Fonts ja Tailwind CSS CDN bálvalusain. Dát bálvalusat sáhttet oažžut teknalaš oktavuođadieđuid go siidu láddejuvvo.",
+          "Elle ii sáhte stivret mo Divvun, NDS, Sátni, Google dahje eará olgguldas bálvalusfállit čohkkejit, vurkejit dahje geavahit dieđuid maid sii ožžot. Ovdalgo geavahat duohta dahje hearki materiála, loga áššáigullevaš bálvalusaid dálá priváhtavuođadieđáhusaid ja eavttuid. Mii eat sáhte dáhkidit ahte olgguldas bálvalusfállit eai vurke dieđuid."
+        ]
+      },
+      {
+        "title": "Gažaldagat prošeavtta birra",
+        "paragraphs": [
+          "Jus dus leat gažaldagat Elle birra, geavat prošeavtta oktavuođadieđuid mat leat siiddu vuolábealde. Jus gažaldagat gusket báikkálaš sajáiduhttima dahje olgguldas bálvalusa priváhtavuhtii, váldde oktavuođa dan doaimmaheaddjiin dahje loga dan almmuhuvvon njuolggadusaid."
+        ]
+      }
+    ]
+  },
+
+  "faq": [
+    {
+      "t": "Dávjá jearahuvvon gažaldagat"
+    },
+    {
+      "q": "Mii dát bálvalus lea?",
+      "a": "Elle lea geahččaladdanlágan neahttalohkkis doaibmi čállinbiras mii ovttastahttá máŋga davvisámegiela giellateknologiija seamma geavahanlavtta sisa. Dálá veršuvdna lea dutkanprototyhppa, ii almmolaččat fálaldahkii biddjojuvvon čállinbálvalus."
+    },
+    {
+      "q": "Makkár gielat doarjjojuvvojit?",
+      "a": "Dálá veršuvdna lea ráhkaduvvon davvisámegillii čállima ja gielladárkkisteami várás. Geavahanlavtta sáhttá geavahit davvisámegillii, dárogillii, suomagillii, ruoššagillii ja eŋgelasgillii, muhto muhtun jorgalusat ja JI-čilgehusgielat leat vel váilevaččat. Eará sámi čállingielat eai vel doarjjojuvvo."
+    },
+    {
+      "q": "Maid sáhtán dahkat dálá veršuvnnain?",
+      "a": "Sáhtát čállit ja formateret davvisámegiel teavstta, dárkkistit čállima ja giellaoahpa, dutkat divvunevttohusaid, ohcat sátnedieđuid ja bivdit JI-veahkehuvvon konteavsttalaš árvvoštallama. Transkripšuvdna, jorgaleapmi ja dokumeanttaid vurken eai leat vel mielde."
+    },
+    {
+      "q": "Mo čállin- ja giellaoahppodárkkisteapmi doaibmá?",
+      "a": "Go čálát, Elle sádde automáhtalaččat rievdaduvvon gappalusaid báikkálaš Flask-duogášosi bokte Divvun olgguldas čállin- ja giellaoahppodárkkistanbálvalussii. Vejolaš meattáhusat merkejuvvojit teakstii ja sáhtát ieš mearridit geavahatgo evttohuvvon divvumiid."
+    },
+    {
+      "q": "Mat leat Sátnedieđut?",
+      "a": "Sátnedieđut ovttastahttet Neahttadigisánit (NDS) morfologiijaanalysaid Sátni sátnegirjemearkkašumiiguin ja terminologiijain. Sáhtát maid dutkat evttohuvvon divvumiid ovdalgo mearridat geavahit daid."
+    },
+    {
+      "q": "Maid JI-árvvoštallan dahká?",
+      "a": "Go válljet «Árvvoštala JI:in», Elle sádde válljejuvvon teavstta dahje dálá gappalusa Geminii ovttas Divvun ja NDS bálvalusain viežžojuvvon gielladieđuiguin. Gemini evttoha vejolaš divvumiid ja addá čilgehusaid. Don sáhtát árvvoštallat evttohusaid ja ieš mearridit makkár rievdadusaid háliidat dahkat."
+    },
+    {
+      "q": "Manne JI-árvvoštallan lea giddejuvvon?",
+      "a": "JI-árvvoštallan lea dál ráddjejuvvon báikkálaš ovddideapmái ja geahččaleapmái. Dan geavaheapmái fertet aktiveret doaimma, rahpat dan neahttalohkkis ja heivehit dohkálaš Gemini API-čoavdaga báikkálaš duogášossodii. Gohččumiid mearri sáhttá maid leat ráddjejuvvon geahččaladdama áigge."
+    },
+    {
+      "q": "Dárbbašango iežan API-čoavdaga?",
+      "a": "Dárbbašat Gemini API-čoavdaga jus háliidat geavahit JI-árvvoštallama báikkálaš sajáiduhttimis. Teakstadoaimmaheaddji vuođđodoaimmat ja dálá giellabálvalusat eai dárbbaš du Gemini-čoavdaga. Gemini-gohččumat sáhttet máksit, ja du ovddasvástádus lea čuovvut bálvalusfálli heivvolaš eavttuid."
+    },
+    {
+      "q": "Vurke go Elle mu dokumeanttaid?",
+      "a": "Ii. Dálá veršuvnnas eai leat dokumeanttaid vurken iige geavaheaddjekontot. Du teaksta lea neahttalohkkis dan botta go barggat, muhto ii vurkejuvvo automáhtalaččat dokumeantan. Neahttalohkki vurke dušše geavahanlavtta giela ja Sátnedieđuid válljejuvvon giela. Muitte kopieret teavstta maid háliidat seailluhit eará dokumeantii ovdalgo gidde teakstadoaimmaheaddji."
+    },
+    {
+      "q": "Sáddejuvvo go mu teaksta olgguldas bálvalusaide?",
+      "a": "Juo. Elle sádde automáhtalaččat rievdaduvvon gappalusaid Divvunii čállin- ja giellaoahppodárkkisteami várás. Sátnedieđut váldet oktavuođa NDS ja Sátni bálvalusaide go dutkat sániid. Eaktodáhtolaš JI-árvvoštallan sádde teavstta ja dan doarju gielladieđuid Google Gemini API:ii. Eambbo dieđuid gávnnat oasis Dieđuid gieđahallan ja priváhtavuohta."
+    },
+    {
+      "q": "Sáhtángo čállit čiegus dahje kultuvrralaččat ráddjejuvvon materiála?",
+      "a": "Mii eat ávžžut geavahit dán dutkanprototyhpa čiegus dahje kultuvrralaččat ráddjejuvvon materiála várás, jus vástideaddji olmmoš dahje organisašuvdna ii leat ovdal árvvoštallan ja dohkkehan áššáigullevaš olgguldas diehtogieđahallama. Álggu geahččaladdamiin geavat hutkojuvvon dahje eará ládje dohkkehuvvon ovdamearkkateavsttaid mat eai sisdoala hearki dieđuid."
+    },
+    {
+      "q": "Doaibmá go teakstadoaimmaheaddji almmá interneahtta haga?",
+      "a": "Ii ollásit. Dálá veršuvdna lea sorjavaš olgguldas giellabálvalusain ja viežžá muhtun prográmmagirjeráddjosiid ja fonttaid goalmmátbeali neahttasiidduin. Dábálaš geavaheapmi gáibida danne interneahttoktavuođa."
+    },
+    {
+      "q": "Sáhtángo transkriberet sága dahje jorgalit teavstta?",
+      "a": "Ii vel. Sága transkripšuvdna, jorgaleapmi ja eará gielladoaimmat leat árvvoštallamis boahttevaš veršuvnnaide."
+    },
+    {
+      "q": "Leatgo evttohuvvon divvumat álo riekta?",
+      "a": "Eai. Sihke Divvun ja Gemini sáhttiba guođđit meattáhusaid fuomáškeahttá dahje evttohit rievdadusaid mat eai heive konteavstii. Morfologiija- ja sátnegirjedieđut sáhttet veahkehit ipmirdit sierra sátnemálliid, muhto eai álo sáhte čájehit mii lea riekta dihto cealkagis. Dárkkis álo divvunevttohusaid ovdalgo geavahat daid."
+    },
+    {
+      "q": "Gii vástida kopiijas maid mun geavahan báikkálaččat?",
+      "a": "Elle lea ovddiduvvon Sámi AI Lab-prošeavttas. Jus sajáiduhtát ja geavahat iežat kopiija, de don dahje du organisašuvdna vástidehpet dan heiveheamis ja doaimmaheamis, maiddái olgguldas API-beassama hárrái. Prošeavtta oktavuođadieđut leat siiddu vuolábealde."
+    }
+  ]
+}

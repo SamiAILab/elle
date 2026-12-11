@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{ brand.default_ui_language }}" data-default-ui-language="{{ brand.default_ui_language }}">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ brand.product_name }}{% endblock %}</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/samiailab-brand.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/editor.css') }}">
+
+    {% block head %}{% endblock %}
+</head>
+
+<body class="sal-page">
+    {% include "components/header.html" %}
+
+    <main class="sal-main">
+        {% block content %}{% endblock %}
+    </main>
+
+    {% include "components/footer.html" %}
+    {% include "components/popups.html" %}
+
+    <script type="module" src="{{ url_for('static', filename='js/samiailab-ui.js') }}"></script>
+    {% block scripts %}{% endblock %}
+</body>
+
+</html>

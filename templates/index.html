@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}{{ brand.product_name }}{% endblock %}
+
+{% block content %}
+<div class="sal-shell py-4">
+    <div class="text-center mb-6">
+        <h1 id="appTitle" class="text-2xl md:text-3xl font-bold text-gray-800"></h1>
+    </div>
+
+    {% include "components/editor.html" %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ url_for('static', filename='js/editor/editor.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,282 @@
+{
+  "title": "Samisk tekstredigerer",
+  "close": "Lukk",
+  "source": "Kilde",
+  "sources": "Kilder",
+  "language": "Språk",
+  "languages": {
+    "eng": "Engelsk",
+    "nor": "Norsk",
+    "nob": "Bokmål",
+    "nno": "Nynorsk",
+    "fin": "Finsk",
+    "swe": "Svensk",
+    "rus": "Russisk",
+    "lat": "Latin",
+    "sme": "Nordsamisk",
+    "sma": "Sørsamisk",
+    "smj": "Lulesamisk",
+    "smn": "Enaresamisk",
+    "sms": "Skoltesamisk",
+    "sjd": "Kildinsamisk",
+    "sje": "Pitesamisk",
+    "sju": "Umesamisk"
+  },
+
+  "contact": "Kontakt",
+  "about": "Om tjenesten",
+  "aboutP1": "Ta gjerne kontakt dersom du ønsker å bidra, samarbeide, eller planlegger å bruke tjenesten i et prosjekt.",
+  "aboutP2": "Dette er en eksperimentell forskningsprototype. Tilgjengeligheten og ytelsen til eksterne språktjenester kan variere.",
+  "privacyNotice": "Tekst du skriver, sendes automatisk til en ekstern tjeneste for stave- og grammatikkontroll.",
+  "privacyLink": "Les mer om hvordan teksten din behandles.",
+  "faqLink": "Ofte stilte spørsmål.",
+  "credits": "Teknologi og ressurser",
+
+  "editorPlaceholder": "Skriv på nordsamisk…",
+  "editorWord": "ord",
+  "editorWords": "ord",
+  "editorUndo": "Angre",
+  "editorRedo": "Gjør om",
+  "editorBold": "Fet",
+  "editorItalic": "Kursiv",
+  "editorClear": "Tøm",
+
+  "editorChecking": "Sjekker…",
+  "editorChecked": "Sjekket",
+  "editorCheckUnavailable": "Grammatikktjenesten er utilgjengelig",
+  "annotationSpelling": "Rettskriving",
+  "annotationGrammar": "Grammatikk",
+  "suggestionIgnore": "Ignorer",
+  "suggestionWordInfo": "Ordinformasjon",
+
+  "sidebarCollapse": "Skjul seksjon",
+  "sidebarExpand": "Utvid seksjon",
+
+  "wordInfoTitle": "Ordinformasjon",
+  "wordInfoLoading": "Laster ordinformasjon…",
+  "wordInfoError": "Ordinformasjon er utilgjengelig.",
+  "wordInfoEmpty": "Fant ingen ordinformasjon.",
+  "wordInfoMorphology": "Morfologi",
+  "wordInfoAnalyses": "Analyser",
+  "wordInfoMeanings": "Betydninger",
+  "wordInfoTerminology": "Terminologi",
+  "wordInfoRecommended": "Anbefalt",
+  "wordInfoDefinition": "Definisjon",
+  "wordInfoLexicalUnavailable": "Ordbok- og terminologiinformasjon er utilgjengelig.",
+  "wordInfoNoLexicalLanguage": "Ingen ordbok- eller terminologiinformasjon er tilgjengelig på dette språket.",
+
+  "providerNds": "Neahttadigisánit - morfologitjeneste",
+  "providerSatni": "Sátni - ordbok- og terminologitjeneste",
+  "providerDivvun": "Divvun - stave- og grammatikkontroll",
+  "providerGemini": "Gemini - KI-assistert kontekstuell gjennomgang",
+
+  "morphNoun": "substantiv",
+  "morphVerb": "verb",
+  "morphAdjective": "adjektiv",
+  "morphProperNoun": "egennavn",
+  "morphAgentNoun": "agensnomen",
+  "morphAttributive": "attributiv",
+  "morphIntransitive": "intransitiv",
+  "morphTransitive": "transitiv",
+
+  "morphSingular": "entall",
+  "morphDual": "totall",
+  "morphPlural": "flertall",
+
+  "morphFirstPersonSingular": "første person entall",
+  "morphSecondPersonSingular": "andre person entall",
+  "morphThirdPersonSingular": "tredje person entall",
+  "morphFirstPersonDual": "første person totall",
+  "morphSecondPersonDual": "andre person totall",
+  "morphThirdPersonDual": "tredje person totall",
+  "morphFirstPersonPlural": "første person flertall",
+  "morphSecondPersonPlural": "andre person flertall",
+  "morphThirdPersonPlural": "tredje person flertall",
+
+  "morphNominative": "nominativ",
+  "morphAccusative": "akkusativ",
+  "morphGenitive": "genitiv",
+  "morphIllative": "illativ",
+  "morphLocative": "lokativ",
+  "morphComitative": "komitativ",
+  "morphEssive": "essiv",
+
+  "morphIndicative": "indikativ",
+  "morphConditional": "kondisjonalis",
+  "morphPotential": "potensialis",
+  "morphImperative": "imperativ",
+  "morphPresent": "presens",
+  "morphPast": "preteritum",
+  "morphInfinitive": "infinitiv",
+  "morphConnegative": "nektelsesform",
+  "morphPresentParticiple": "presens partisipp",
+  "morphPerfectParticiple": "perfektum partisipp",
+
+  "morphPossessiveFirstPersonSingular": "possessivsuffiks første person entall",
+  "morphPossessiveThirdPersonSingular": "possessivsuffiks tredje person entall",
+  "morphCompoundSingularNominative": "sammensetningsform, entall nominativ",
+  "morphCompoundSingularGenitive": "sammensetningsform, entall genitiv",
+  "morphFocusBa": "fokuspartikkel -ba",
+  "morphFemaleName": "kvinnenavn",
+  "morphMaleName": "mannsnavn",
+
+  "contextPreviewButton": "Åpne KI-gjennomgang",
+  "contextPreviewTitle": "Kontekstuell gjennomgang",
+  "contextPreviewDisclaimer": "Gjennomgangen sender teksten som vises, til en ekstern KI-tjeneste. Ikke send inn konfidensiell, personlig eller kulturelt beskyttet tekst. Ingen endringer utføres automatisk.",
+  "contextPreviewSelected": "Valgt tekst",
+  "contextPreviewParagraph": "Gjeldende avsnitt",
+  "contextPreviewNoText": "Skriv eller velg tekst for gjennomgang.",
+  "contextPreviewTooLong": "Velg opptil 1 000 tegn for KI-gjennomgang.",
+  "contextPreviewRussianNotice": "Russiske KI-forklaringer støttes ikke ennå. Engelsk vil bli brukt.",
+
+  "contextReviewRun": "Gå gjennom med KI",
+  "contextReviewLoading": "Gjennomgår tekst…",
+  "contextReviewApply": "Bruk rettelsen",
+  "contextReviewApplyAll": "Bruk alle tilgjengelige rettelser ({count})",
+  "contextReviewAllApplied": "Alle foreslåtte rettelser er tatt i bruk.",
+  "contextReviewCannotApply": "Denne rettelsen kan ikke brukes automatisk på en sikker måte. Rediger teksten manuelt.",
+  "contextReviewNoIssues": "Ingen feil rapportert. Dette garanterer ikke at teksten er feilfri.",
+  "contextReviewLocked": "KI-gjennomgang er låst. Lås opp den lokale nettleserøkten først.",
+  "contextReviewLimit": "Kvoten for utviklingsgjennomgang er nådd.",
+  "contextReviewUnavailable": "Kontekstuell gjennomgang er for øyeblikket utilgjengelig.",
+  "contextReviewLanguageChanged": "Grensesnittspråket ble endret. Kjør gjennomgangen på nytt for å få forklaringer på det valgte språket.",
+
+  "contextPreviewGrammar": "Grammatikk",
+  "contextPreviewSpelling": "Rettskriving",
+  "contextReviewWordChoice": "Ordvalg",
+  "contextReviewOther": "Annet",
+  "contextReviewWarning": "KI-genererte forslag kan være feil. Se nøye over dem før du gjør endringer.",
+
+  "privacy": {
+    "title": "Behandling av opplysninger og personvern",
+    "sections": [
+      {
+        "title": "Om denne forskningsprototypen",
+        "paragraphs": [
+          "Elle er et nettleserbasert skriveverktøy for nordsamisk. Den nåværende versjonen tilbyr tekstredigering, stave- og grammatikkontroll, ordinformasjon og valgfri KI-assistert gjennomgang. Transkripsjon og oversettelse er foreløpig ikke tilgjengelig.",
+          "Når du kjører prosjektet på din egen datamaskin, leverer Flask-applikasjonen redigeringsverktøyet lokalt. Enkelte funksjoner kontakter likevel eksterne tjenester via internett."
+        ]
+      },
+      {
+        "title": "Før du skriver inn tekst",
+        "paragraphs": [
+          "Redigeringsverktøyet sender automatisk endrede avsnitt til en ekstern tjeneste for stave- og grammatikkontroll. Andre funksjoner sender også tekst eller enkeltord til eksterne tjenester når du bruker dem. Ikke skriv inn konfidensielt, personlig eller kulturelt beskyttet materiale uten å ha kontrollert at de aktuelle tjenestene og deres behandling av opplysninger er egnet. Vi anbefaler å bruke godkjente eksempeltekster uten sensitive opplysninger når du prøver ut verktøyet."
+        ]
+      },
+      {
+        "title": "Hvem har ansvaret for en lokal installasjon?",
+        "paragraphs": [
+          "Den som kjører sin egen lokale kopi av Elle, har ansvar for hvordan den konfigureres og brukes, inkludert eventuelle API-nøkler til eksterne tjenester. Eksterne tjenesteleverandører har egne ansvarsforhold og bruksvilkår. Denne informasjonen beskriver hvordan den nåværende applikasjonen fungerer, men er ikke en fullstendig personvernerklæring fra en institusjon."
+        ]
+      }
+    ],
+    "detailTitle": "Hvordan den nåværende applikasjonen behandler opplysninger",
+    "details": [
+      {
+        "title": "Tekstredigering og lokal lagring",
+        "paragraphs": [
+          "Teksten din ligger i redigeringsverktøyet i nettleseren mens du arbeider. Den nåværende versjonen har ikke brukerkontoer, dokumentopplasting eller skylagring av dokumenter. Valgt grensesnittspråk og foretrukket språk for ordinformasjon lagres i nettleserens lokale lagring, men dokumentteksten lagres ikke der.",
+          "Nettleseren, utviklingsverktøyene og den lokale serveren kan opprette ytterligere opplysninger, for eksempel tilgangs- eller feillogger. Å lukke siden fjerner ikke nødvendigvis opplysninger som er lagret av nettleseren, datamaskinen eller eksterne tjenester."
+        ]
+      },
+      {
+        "title": "Automatisk stave- og grammatikkontroll",
+        "paragraphs": [
+          "Når du redigerer tekst, sender Elle automatisk endrede avsnitt via den lokale Flask-serveren til Divvuns eksterne tjeneste for stave- og grammatikkontroll. Etter hvert som du skriver, kan mesteparten av dokumentet bli sendt til kontroll. Nylige kontrollresultater kan også lagres midlertidig i nettleserens minne."
+        ]
+      },
+      {
+        "title": "Ordinformasjon",
+        "paragraphs": [
+          "Når du undersøker et ord eller et forslag til rettelse, kontakter Elle Neahttadigisánit (NDS) og Sátni via den lokale serverdelen. Disse tjenestene gir blant annet morfologiske analyser, ordbokbetydninger og terminologi."
+        ]
+      },
+      {
+        "title": "KI-assistert kontekstuell gjennomgang",
+        "paragraphs": [
+          "KI-gjennomgang er valgfritt og kjøres bare når du velger «Gå gjennom med KI». For å bruke funksjonen må du aktivere lokal utviklertilgang og konfigurere en Gemini API-nøkkel. Den nåværende versjonen sender den valgte teksten eller avsnittet til Googles Gemini-API sammen med relevant språkinformasjon hentet fra Divvun og NDS.",
+          "KI-genererte forslag er ikke alltid riktige. Redigeringsverktøyet viser foreslåtte rettelser slik at du kan vurdere dem, og bruker dem ikke uten din godkjenning. Forespørsler til Gemini-API-et kan også medføre kostnader, avhengig av kontoen og faktureringsinnstillingene dine."
+        ]
+      },
+      {
+        "title": "Eksterne ressurser og lagringstid",
+        "paragraphs": [
+          "Elle laster også inn enkelte frontendressurser fra eksterne nettsteder, blant annet esm.sh, Google Fonts og Tailwind CSS CDN. Disse tjenestene kan motta teknisk tilkoblingsinformasjon når siden lastes inn.",
+          "Elle kontrollerer ikke hvordan Divvun, NDS, Sátni, Google eller andre eksterne leverandører samler inn, lagrer eller bruker informasjonen de mottar. Før du arbeider med ekte eller sensitive opplysninger, bør du lese de gjeldende personvernerklæringene og vilkårene for de aktuelle tjenestene. Vi kan ikke garantere at eksterne leverandører ikke lagrer opplysninger."
+        ]
+      },
+      {
+        "title": "Spørsmål om prosjektet",
+        "paragraphs": [
+          "Har du spørsmål om Elle, kan du bruke kontaktopplysningene i bunnteksten. Har du spørsmål om personvern knyttet til en lokalt installert kopi eller en ekstern tjeneste, bør du kontakte den ansvarlige operatøren eller lese vedkommendes publiserte retningslinjer."
+        ]
+      }
+    ]
+  },
+
+  "faq": [
+    {
+      "t": "Ofte stilte spørsmål"
+    },
+    {
+      "q": "Hva er denne tjenesten?",
+      "a": "Elle er et eksperimentelt, nettleserbasert skriveverktøy som samler flere språkteknologier for nordsamisk i ett grensesnitt. Den nåværende versjonen er en forskningsprototype, ikke en offentlig driftet skrivetjeneste."
+    },
+    {
+      "q": "Hvilke språk støttes?",
+      "a": "Den nåværende versjonen er laget for å skrive og kontrollere nordsamisk. Grensesnittet finnes på nordsamisk, norsk, finsk, russisk og engelsk, men enkelte oversettelser og språk for KI-forklaringer er ufullstendige. Andre samiske skriftspråk støttes foreløpig ikke."
+    },
+    {
+      "q": "Hva kan jeg gjøre med den nåværende versjonen?",
+      "a": "Du kan skrive og formatere nordsamisk tekst, kontrollere staving og grammatikk, undersøke foreslåtte rettelser, slå opp ordinformasjon og be om KI-assistert kontekstuell gjennomgang. Transkripsjon, oversettelse og dokumentlagring er foreløpig ikke inkludert."
+    },
+    {
+      "q": "Hvordan fungerer stave- og grammatikkontrollen?",
+      "a": "Mens du skriver, sender Elle automatisk endrede avsnitt via den lokale Flask-serverdelen til Divvuns eksterne tjeneste for stave- og grammatikkontroll. Mulige feil markeres i teksten, og du velger selv om du vil bruke forslagene til rettelser."
+    },
+    {
+      "q": "Hva er Ordinformasjon?",
+      "a": "Ordinformasjon kombinerer morfologiske analyser fra Neahttadigisánit (NDS) med ordbokbetydninger og terminologi fra Sátni. Du kan også bruke funksjonen til å undersøke foreslåtte rettelser før du bestemmer deg."
+    },
+    {
+      "q": "Hva gjør KI-gjennomgang?",
+      "a": "Når du velger «Gå gjennom med KI», sender Elle den valgte teksten eller det gjeldende avsnittet til Gemini sammen med relevant informasjon fra Divvun og NDS. Gemini foreslår mulige rettelser og gir forklaringer. Du kan vurdere forslagene og bestemme hvilke endringer du eventuelt vil bruke."
+    },
+    {
+      "q": "Hvorfor er KI-gjennomgang låst?",
+      "a": "KI-gjennomgang er foreløpig begrenset til lokal utvikling og testing. Du må aktivere funksjonen, låse den opp i nettleseren og konfigurere en gyldig Gemini API-nøkkel på den lokale serverdelen. Antallet forespørsler kan også være begrenset under testing."
+    },
+    {
+      "q": "Trenger jeg min egen API-nøkkel?",
+      "a": "Du trenger en Gemini API-nøkkel for å bruke KI-gjennomgang i en lokal installasjon. De grunnleggende skrivefunksjonene og de eksisterende språktjenestene krever ikke en Gemini-nøkkel. Gemini-forespørsler kan medføre kostnader, og du har ansvar for å følge leverandørens gjeldende vilkår."
+    },
+    {
+      "q": "Lagrer Elle dokumentene mine?",
+      "a": "Nei. Den nåværende versjonen har verken dokumentlagring eller brukerkontoer. Teksten din ligger i nettleseren mens du arbeider, men lagres ikke automatisk som et dokument. Nettleseren lagrer bare grensesnittspråket og foretrukket språk for ordinformasjon. Husk å kopiere tekst du vil ta vare på, til et annet dokument før du lukker redigeringsverktøyet."
+    },
+    {
+      "q": "Sendes teksten min til eksterne tjenester?",
+      "a": "Ja. Elle sender automatisk endrede avsnitt til Divvun for stave- og grammatikkontroll. Ordinformasjon kontakter NDS og Sátni når du undersøker ord, og valgfri KI-gjennomgang sender tekst og tilhørende språkinformasjon til Googles Gemini-API. Du finner mer informasjon under Behandling av opplysninger og personvern."
+    },
+    {
+      "q": "Kan jeg skrive inn konfidensielt eller kulturelt beskyttet materiale?",
+      "a": "Vi anbefaler ikke å bruke denne forskningsprototypen til konfidensielt eller kulturelt beskyttet materiale med mindre den ansvarlige personen eller organisasjonen har vurdert og godkjent den aktuelle eksterne behandlingen. Bruk oppdiktede eller på annen måte godkjente eksempeltekster uten sensitive opplysninger under de første forsøkene."
+    },
+    {
+      "q": "Fungerer redigeringsverktøyet uten internett?",
+      "a": "Ikke fullt ut. Den nåværende versjonen er avhengig av eksterne språktjenester og laster inn enkelte biblioteker og skrifttyper fra tredjepartsnettsteder. Du trenger derfor internettforbindelse for normal bruk."
+    },
+    {
+      "q": "Kan jeg transkribere tale eller oversette tekst?",
+      "a": "Ikke ennå. Taletranskripsjon, oversettelse og flere andre språkfunksjoner vurderes for fremtidige versjoner."
+    },
+    {
+      "q": "Er forslagene til rettelser alltid riktige?",
+      "a": "Nei. Både Divvun og Gemini kan overse feil eller foreslå endringer som ikke passer i sammenhengen. Morfologisk informasjon og ordbokopplysninger kan hjelpe deg å forstå ulike ordformer, men kan ikke alltid avgjøre hvilken form som er riktig i en bestemt setning. Vurder alltid forslagene før du bruker dem."
+    },
+    {
+      "q": "Hvem har ansvaret for en kopi jeg kjører lokalt?",
+      "a": "Elle er utviklet innenfor Sámi AI Lab-prosjektet. Hvis du installerer og kjører din egen kopi, har du eller organisasjonen din ansvar for å konfigurere og drifte den, inkludert tilgang til eksterne API-er. Kontaktopplysningene til prosjektet finnes i bunnteksten."
+    }
+  ]
+}

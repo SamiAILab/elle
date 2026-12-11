@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+.secrets/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Node.js dependencies
+node_modules/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Local test data and recordings
+local-data/
+recordings/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Sámi Made certification mark: local authorised installs only, not public source
+/static/images/Sami-made-logo.png

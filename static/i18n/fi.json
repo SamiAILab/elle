@@ -1,0 +1,282 @@
+{
+  "title": "Saamenkielinen tekstieditori",
+  "close": "Sulje",
+  "source": "Lähde",
+  "sources": "Lähteet",
+  "language": "Kieli",
+  "languages": {
+    "eng": "Englanti",
+    "nor": "Norja",
+    "nob": "Norja Bokmål",
+    "nno": "Norja Nynorsk",
+    "fin": "Suomi",
+    "swe": "Ruotsi",
+    "rus": "Venäjä",
+    "lat": "Latina",
+    "sme": "Pohjoissaame",
+    "sma": "Eteläsaame",
+    "smj": "Luulajansaame",
+    "smn": "Inarinsaame",
+    "sms": "Koltansaame",
+    "sjd": "Kildininsaame",
+    "sje": "Piitimensaame",
+    "sju": "Uumajansaame"
+  },
+
+  "contact": "Yhteystiedot",
+  "about": "Tietoa palvelusta",
+  "aboutP1": "Ota meihin yhteyttä, jos haluat osallistua kehitykseen, tehdä yhteistyötä tai suunnitella palvelun käyttöä projektissa.",
+  "aboutP2": "Tämä on kokeellinen sovellusprototyyppi. Ulkoisten kielipalvelujen saatavuus ja suorituskyky voivat vaihdella.",
+  "privacyNotice": "Kirjoittamasi teksti lähetetään automaattisesti ulkoiseen palveluun oikeinkirjoituksen ja kieliopin tarkistamista varten.",
+  "privacyLink": "Lue lisää siitä, miten tekstiäsi käsitellään.",
+  "faqLink": "Usein kysytyt kysymykset.",
+  "credits": "Teknologia ja resurssit",
+
+  "editorPlaceholder": "Kirjoita pohjoissaameksi…",
+  "editorWord": "sana",
+  "editorWords": "sanaa",
+  "editorUndo": "Kumoa",
+  "editorRedo": "Tee uudelleen",
+  "editorBold": "Lihavointi",
+  "editorItalic": "Kursivointi",
+  "editorClear": "Tyhjennä",
+
+  "editorChecking": "Tarkistetaan…",
+  "editorChecked": "Tarkistettu",
+  "editorCheckUnavailable": "Kielioppipalvelu ei ole saatavilla.",
+  "annotationSpelling": "Oikeinkirjoitus",
+  "annotationGrammar": "Kielioppi",
+  "suggestionIgnore": "Ohita",
+  "suggestionWordInfo": "Sanatiedot",
+
+  "sidebarCollapse": "Pienennä osio",
+  "sidebarExpand": "Laajenna osio",
+
+  "wordInfoTitle": "Sanatiedot",
+  "wordInfoLoading": "Ladataan sanatietoja…",
+  "wordInfoError": "Sanatietoja ei ole saatavilla.",
+  "wordInfoEmpty": "Sanatietoja ei löytynyt.",
+  "wordInfoMorphology": "Morfologia",
+  "wordInfoAnalyses": "Analyysit",
+  "wordInfoMeanings": "Merkitykset",
+  "wordInfoTerminology": "Terminologia",
+  "wordInfoRecommended": "Suositeltu",
+  "wordInfoDefinition": "Määritelmä",
+  "wordInfoLexicalUnavailable": "Sanakirja- ja termitietoja ei ole saatavilla.",
+  "wordInfoNoLexicalLanguage": "Tällä kielellä ei ole saatavilla sanakirja- tai termitietoja.",
+
+  "providerNds": "Neahttadigisánit - morfologiapalvelu",
+  "providerSatni": "Sátni - sanakirja- ja termipalvelu",
+  "providerDivvun": "Divvun - oikeinkirjoituksen ja kieliopin tarkistuspalvelu",
+  "providerGemini": "Gemini - tekoälyavusteinen kontekstuaalinen tarkistus",
+
+  "morphNoun": "substantiivi",
+  "morphVerb": "verbi",
+  "morphAdjective": "adjektiivi",
+  "morphProperNoun": "erisnimi",
+  "morphAgentNoun": "tekijän nimi",
+  "morphAttributive": "attribuuttimuoto",
+  "morphIntransitive": "intransitiivinen",
+  "morphTransitive": "transitiivinen",
+
+  "morphSingular": "yksikkö",
+  "morphDual": "kaksikko",
+  "morphPlural": "monikko",
+
+  "morphFirstPersonSingular": "yksikön ensimmäinen persoona",
+  "morphSecondPersonSingular": "yksikön toinen persoona",
+  "morphThirdPersonSingular": "yksikön kolmas persoona",
+  "morphFirstPersonDual": "kaksikon ensimmäinen persoona",
+  "morphSecondPersonDual": "kaksikon toinen persoona",
+  "morphThirdPersonDual": "kaksikon kolmas persoona",
+  "morphFirstPersonPlural": "monikon ensimmäinen persoona",
+  "morphSecondPersonPlural": "monikon toinen persoona",
+  "morphThirdPersonPlural": "monikon kolmas persoona",
+
+  "morphNominative": "nominatiivi",
+  "morphAccusative": "akkusatiivi",
+  "morphGenitive": "genetiivi",
+  "morphIllative": "illatiivi",
+  "morphLocative": "lokatiivi",
+  "morphComitative": "komitatiivi",
+  "morphEssive": "essiivi",
+
+  "morphIndicative": "indikatiivi",
+  "morphConditional": "konditionaali",
+  "morphPotential": "potentiaali",
+  "morphImperative": "imperatiivi",
+  "morphPresent": "preesens",
+  "morphPast": "imperfekti",
+  "morphInfinitive": "infinitiivi",
+  "morphConnegative": "kieltomuoto",
+  "morphPresentParticiple": "preesensin partisiippi",
+  "morphPerfectParticiple": "perfektin partisiippi",
+
+  "morphPossessiveFirstPersonSingular": "yksikön 1. persoonan omistusliite",
+  "morphPossessiveThirdPersonSingular": "yksikön 3. persoonan omistusliite",
+  "morphCompoundSingularNominative": "yhdyssanan osa, yksikön nominatiivi",
+  "morphCompoundSingularGenitive": "yhdyssanan osa, yksikön genetiivi",
+  "morphFocusBa": "fokuspartikkeli -ba",
+  "morphFemaleName": "naisen nimi",
+  "morphMaleName": "miehen nimi",
+
+  "contextPreviewButton": "Avaa tekoälytarkistus",
+  "contextPreviewTitle": "Kontekstuaalinen tarkistus",
+  "contextPreviewDisclaimer": "Tarkistus lähettää näkyvissä olevan tekstin ulkoiseen tekoälypalveluun. Älä lähetä luottamuksellista, henkilötietoja sisältävää tai kulttuurisesti suojeltavaa tekstiä. Muutoksia ei tehdä automaattisesti.",
+  "contextPreviewSelected": "Valittu teksti",
+  "contextPreviewParagraph": "Nykyinen kappale",
+  "contextPreviewNoText": "Kirjoita tai valitse tarkistettava teksti.",
+  "contextPreviewTooLong": "Valitse tekoälytarkistukseen enintään 1 000 merkkiä.",
+  "contextPreviewRussianNotice": "Venäjänkielisiä tekoälyselityksiä ei vielä tueta. Selitykset annetaan englanniksi.",
+
+  "contextReviewRun": "Tarkista tekoälyllä",
+  "contextReviewLoading": "Tarkistetaan tekstiä…",
+  "contextReviewApply": "Käytä korjausta",
+  "contextReviewApplyAll": "Käytä kaikki käytettävissä olevat korjaukset ({count})",
+  "contextReviewAllApplied": "Kaikki ehdotetut korjaukset on tehty.",
+  "contextReviewCannotApply": "Tätä korjausta ei voi tehdä turvallisesti automaattisesti. Muokkaa tekstiä käsin.",
+  "contextReviewNoIssues": "Ongelmia ei raportoitu. Tämä ei takaa, että teksti on oikein.",
+  "contextReviewLocked": "Tekoälytarkistus on lukittu. Avaa paikallisen selainistunnon lukitus ensin.",
+  "contextReviewLimit": "Kehitystestausten tarkistuskiintiö on täynnä.",
+  "contextReviewUnavailable": "Kontekstuaalinen tarkistus ei ole tällä hetkellä käytettävissä.",
+  "contextReviewLanguageChanged": "Käyttöliittymän kieli vaihtui. Tee tarkistus uudelleen saadaksesi selitykset valitulla kielellä.",
+
+  "contextPreviewGrammar": "Kielioppi",
+  "contextPreviewSpelling": "Oikeinkirjoitus",
+  "contextReviewWordChoice": "Sanavalinta",
+  "contextReviewOther": "Muu",
+  "contextReviewWarning": "Tekoälyn ehdotukset voivat olla virheellisiä. Tarkista ne huolellisesti ennen muutosten tekemistä.",
+
+  "privacy": {
+    "title": "Tietojen käsittely ja tietosuoja",
+    "sections": [
+      {
+        "title": "Tietoa tästä sovellusprototyypistä",
+        "paragraphs": [
+          "Elle on selaimessa toimiva pohjoissaamenkielinen kirjoitusympäristö. Nykyisessä versiossa voit kirjoittaa ja muokata tekstiä, tarkistaa oikeinkirjoitusta ja kielioppia, tarkastella sanatietoja sekä halutessasi käyttää tekoälyavusteista tekstintarkistusta. Puheen litterointi ja tekstin kääntäminen eivät ole vielä käytettävissä.",
+          "Kun käytät Elleä omalla tietokoneellasi, sovellus toimii paikallisen Flask-palvelimen kautta. Osa toiminnoista edellyttää kuitenkin internetyhteyttä ulkoisiin palveluihin."
+        ]
+      },
+      {
+        "title": "Ennen kuin aloitat kirjoittamisen",
+        "paragraphs": [
+          "Elle lähettää muuttuneet tekstikappaleet automaattisesti ulkoiseen palveluun oikeinkirjoituksen ja kieliopin tarkistusta varten. Myös muut toiminnot lähettävät tekstiä tai yksittäisiä sanoja ulkoisiin palveluihin, kun käytät niitä.  Älä kirjoita editoriin luottamuksellista, henkilötietoja sisältävää tai kulttuurisesti suojeltavaa aineistoa, ellet ole ensin varmistanut, että käytettävät palvelut ja niiden tietojenkäsittelykäytännöt soveltuvat kyseisen aineiston käsittelyyn. Suosittelemme käyttämään kokeiluissa vain hyväksyttyjä esimerkkitekstejä, jotka eivät sisällä arkaluonteisia tietoja."
+        ]
+      },
+      {
+        "title": "Kuka vastaa paikallisesta asennuksesta?",
+        "paragraphs": [
+          "Jos käytät Ellen paikallista kopiota omalla tietokoneellasi, vastaat itse sovelluksen asetuksista ja käytöstä sekä mahdollisista ulkoisten palvelujen API-avaimista. Ulkoisilla palveluntarjoajilla on omat käyttöehtonsa ja tietojenkäsittelyyn liittyvät vastuunsa. Tämä kuvaus koskee sovelluksen nykyistä toimintaa eikä korvaa organisaation varsinaista tietosuojaselostetta."
+        ]
+      }
+    ],
+    "detailTitle": "Miten Elle käsittelee tietoja",
+    "details": [
+      {
+        "title": "Tekstin muokkaaminen ja paikallinen tallennus",
+        "paragraphs": [
+          "Kirjoittamasi teksti säilyy selaimen editorissa työskentelyn ajan. Nykyisessä versiossa ei ole käyttäjätilejä, asiakirjatiedostojen lataustoimintoa tai pilvitallennusta. Sovellus tallentaa valitsemasi käyttöliittymäkielen ja Sanatiedot-toiminnon ensisijaisen kielen selaimen paikalliseen tallennustilaan, mutta itse asiakirjaa ei tallenneta sinne.",
+          "Selain, kehitystyökalut ja paikallinen palvelin voivat luoda myös muita tietoja, kuten käyttö- ja virhelokeja. Sivun sulkeminen ei välttämättä poista kaikkia selaimeen, tietokoneelle tai ulkoisiin palveluihin tallentuneita tietoja."
+        ]
+      },
+      {
+        "title": "Automaattinen oikeinkirjoituksen ja kieliopin tarkistus",
+        "paragraphs": [
+          "Kun muokkaat tekstiä, Elle lähettää muuttuneet kappaleet automaattisesti paikallisen Flask-palvelimen kautta ulkoiseen Divvun-palveluun oikeinkirjoituksen ja kieliopin tarkistusta varten. Kirjoittamisen jatkuessa suurin osa tekstistä päätyy lopulta tarkistettavaksi. Viimeaikaisia tarkistustuloksia voidaan myös säilyttää väliaikaisesti selaimen muistissa."
+        ]
+      },
+      {
+        "title": "Sanatiedot",
+        "paragraphs": [
+          "Kun tarkastelet sanaa tai korjausehdotusta, Elle hakee tietoja Neahttadigisánit (NDS)- ja Sátni-palveluista paikallisen taustapalvelimen kautta. Näistä palveluista saadaan muun muassa sanojen morfologisia analyysejä, sanakirjamerkityksiä ja termitietoja."
+        ]
+      },
+      {
+        "title": "Tekoälyavusteinen tekstin tarkistus",
+        "paragraphs": [
+          "Tekoälytarkistus on valinnainen toiminto, joka käynnistyy vain, kun valitset ”Tarkista tekoälyllä”. Sen käyttö edellyttää toiminnon lukituksen avaamista ja Gemini-API-avaimen määrittämistä. Tässä versiossa Googlen Gemini-rajapintaan lähetetään valittu teksti tai nykyinen kappale sekä Divvunilta ja NDS:ltä kerättyä asiaankuuluvaa kielitietoa.",
+          "Tekoälyn ehdotukset eivät aina ole oikeita. Elle antaa korjausehdotukset tarkistettavaksesi, ja voit itse päättää, mitkä niistä haluat hyväksyä. Gemini-rajapinnan käytöstä voi myös aiheutua kustannuksia tilisi ja laskutusasetustesi mukaan."
+        ]
+      },
+      {
+        "title": "Ulkoiset resurssit ja tietojen säilyttäminen",
+        "paragraphs": [
+          "Elle lataa osan käyttöliittymän tarvitsemista resursseista ulkoisilta verkkopalvelimilta, kuten esm.sh:sta, Google Fontsista ja Tailwind CSS:n CDN-palvelusta. Kun sivu ladataan, nämä palvelut voivat saada yhteyteen liittyviä teknisiä tietoja.",
+          "Elle ei voi vaikuttaa siihen, miten Divvun, NDS, Sátni, Google tai muut ulkoiset palveluntarjoajat keräävät, tallentavat tai käyttävät niille välitettyjä tietoja. Tutustu käyttämiesi palvelujen ajantasaisiin tietosuojaselosteisiin ja käyttöehtoihin ennen kuin käsittelet todellista tai arkaluonteista aineistoa. Emme voi taata, etteivät ulkoiset palveluntarjoajat säilytä niille lähetettyjä tietoja."
+        ]
+      },
+      {
+        "title": "Kysymyksiä projektista",
+        "paragraphs": [
+          "Jos sinulla on kysyttävää Ellestä, löydät projektin yhteystiedot sivun alatunnisteesta. Jos kysymyksesi koskee paikallisen asennuksen tai ulkoisen palvelun tietosuojaa, ota yhteyttä kyseisen palvelun ylläpitäjään tai tutustu sen julkaisemiin tietosuojakäytäntöihin."
+        ]
+      }
+    ]
+  },
+
+  "faq": [
+    {
+      "t": "Usein kysytyt kysymykset"
+    },
+    {
+      "q": "Mikä tämä palvelu on?",
+      "a": "Elle on kokeellinen selaimessa toimiva kirjoitusympäristö, joka kokoaa useita pohjoissaamen kieliteknologioita yhteen käyttöliittymään. Nykyinen versio on tutkimuskäyttöön kehitetty prototyyppi, ei vielä yleiseen käyttöön tarkoitettu, ylläpidetty kirjoituspalvelu."
+    },
+    {
+      "q": "Mitä kieliä tuetaan?",
+      "a": "Nykyinen versio on tarkoitettu pohjoissaamenkielisen tekstin kirjoittamiseen ja tarkistamiseen. Käyttöliittymä on saatavilla pohjoissaameksi, norjaksi, suomeksi, venäjäksi ja englanniksi. Käännöksissä on kuitenkin vielä puutteita, eikä tekoälyn selityksiä ole saatavilla kaikilla käyttöliittymän kielillä. Muita saamen kieliä ei vielä tueta."
+    },
+    {
+      "q": "Mitä voin tehdä nykyisellä versiolla?",
+      "a": "Voit kirjoittaa ja muotoilla pohjoissaamenkielistä tekstiä, tarkistaa oikeinkirjoituksen ja kieliopin, tutkia korjausehdotuksia, hakea sanatietoja sekä pyytää tekoälyltä tekstin asiayhteyden huomioivaa tarkistusta. Puheen litterointi, tekstin kääntäminen ja asiakirjojen tallentaminen eivät vielä kuulu sovelluksen toimintoihin."
+    },
+    {
+      "q": "Miten oikeinkirjoituksen ja kieliopin tarkistus toimii?",
+      "a": "Kirjoittaessasi Elle lähettää muuttuneet tekstikappaleet automaattisesti paikallisen Flask-taustapalvelimen kautta Divvun-tarkistuspalveluun. Mahdolliset virheet merkitään editorissa, ja voit itse päättää, hyväksytkö ehdotetut korjaukset."
+    },
+    {
+      "q": "Mitä Sanatiedot-toiminto tekee?",
+      "a": "Sanatiedot-toiminto kokoaa yhteen Neahttadigisánit (NDS) -palvelun morfologisia analyysejä sekä Sátni-palvelun sanakirja- ja termitietoja. Voit tarkastella myös korjausehdotuksiin liittyviä sanatietoja ennen kuin päätät hyväksyä korjauksen."
+    },
+    {
+      "q": "Mitä tekoälytarkistus tekee?",
+      "a": "Kun valitset ”Tarkista tekoälyllä”, Elle lähettää valitun tekstin tai nykyisen kappaleen Geminille yhdessä Divvunilta ja NDS:ltä kerättyjen kielitietojen kanssa. Gemini tarkastelee tekstiä asiayhteydessään, ehdottaa mahdollisia korjauksia ja perustelee ehdotuksiaan. Voit arvioida ehdotukset ja päättää itse, mitä muutoksia haluat tehdä."
+    },
+    {
+      "q": "Miksi tekoälytarkistus on lukittu?",
+      "a": "Tekoälytarkistus on toistaiseksi käytettävissä vain paikallisessa kehitys- ja testausympäristössä. Toiminto on otettava erikseen käyttöön, sen lukitus on avattava selaimessa ja paikalliselle taustapalvelimelle on määritettävä voimassa oleva Gemini-API-avain. Testauksen aikana myös pyyntöjen määrää voidaan rajoittaa."
+    },
+    {
+      "q": "Tarvitsenko oman API-avaimen?",
+      "a": "Tarvitset Gemini-API-avaimen, jos haluat käyttää tekoälytarkistusta omalla paikallisella asennuksellasi. Editorin perustoiminnot ja muut nykyiset kielipalvelut eivät edellytä Gemini-avainta. Gemini-rajapinnan käytöstä voi aiheutua maksuja, ja sinun on noudatettava palveluntarjoajan käyttöehtoja."
+    },
+    {
+      "q": "Tallentaako Elle asiakirjani?",
+      "a": "Ei. Nykyisessä versiossa ei ole käyttäjätilejä eikä asiakirjojen tallennustoimintoa. Tekstisi säilyy selaimessa työskentelyn ajan, mutta sitä ei tallenneta automaattisesti asiakirjaksi. Elle tallentaa selaimen paikalliseen tallennustilaan vain valitsemasi käyttöliittymäkielen ja Sanatiedot-toiminnon ensisijaisen kielen. Muista kopioida säilytettävä teksti talteen ennen kuin suljet editorin."
+    },
+    {
+      "q": "Lähetetäänkö tekstiäni ulkoisiin palveluihin?",
+      "a": "Kyllä. Elle lähettää muuttuneet tekstikappaleet automaattisesti Divvun-palveluun oikeinkirjoituksen ja kieliopin tarkistusta varten. Sanatiedot-toiminto välittää tarkasteltavia sanoja NDS- ja Sátni-palveluihin. Valinnainen tekoälytarkistus lähettää tekstiä ja sitä tukevaa kielitietoa Googlen Gemini-rajapintaan. Lisätietoja löydät kohdasta Tietojen käsittely ja tietosuoja."
+    },
+    {
+      "q": "Voinko syöttää luottamuksellista tai kulttuurisesti suojeltavaa aineistoa?",
+      "a": "Emme suosittele käyttämään tätä tutkimusprototyyppiä luottamuksellisen tai kulttuurisesti suojeltavan aineiston käsittelyyn, ellei aineiston käsittelystä vastaava henkilö tai organisaatio ole ensin arvioinut ja hyväksynyt tietojen lähettämistä ulkoisiin palveluihin. Käytä kokeiluissa mieluiten keksittyjä tai muuten hyväksyttyjä esimerkkitekstejä, jotka eivät sisällä arkaluonteisia tietoja."
+    },
+    {
+      "q": "Toimiiko editori ilman internetyhteyttä?",
+      "a": "Ei kokonaan. Nykyinen versio käyttää ulkoisia kielipalveluja ja lataa osan kirjastoista ja fonteista kolmansien osapuolten verkkopalvelimilta. Editorin tavallinen käyttö edellyttää siis internetyhteyttä."
+    },
+    {
+      "q": "Voinko litteroida puhetta tai kääntää tekstiä?",
+      "a": "Et vielä. Puheen litterointi, tekstin kääntäminen ja monet muut kielitoiminnot voivat olla mahdollisia ominaisuuksia tulevissa versioissa."
+    },
+    {
+      "q": "Ovatko korjausehdotukset aina oikeita?",
+      "a": "Eivät. Sekä Divvun että Gemini voivat jättää virheitä huomaamatta tai ehdottaa muutoksia, jotka eivät sovi asiayhteyteen. Morfologiset analyysit ja sanakirjatiedot auttavat ymmärtämään sanojen eri muotoja ja merkityksiä, mutta ne eivät aina kerro, mikä muoto sopii parhaiten tiettyyn lauseeseen. Tarkista siis ehdotukset aina ennen niiden hyväksymistä."
+    },
+    {
+      "q": "Kuka vastaa paikallisesti käyttämästäni kopiosta?",
+      "a": "Jos asennat Ellen omalle tietokoneellesi, vastuu sovelluksen asetuksista ja käytöstä on sinulla tai organisaatiollasi. Tämä koskee myös yhteyksiä ulkoisiin rajapintoihin. Elle on kehitetty Sámi AI Labissa, jonka yhteystiedot löydät sivun alatunnisteesta."
+    }
+  ]
+}

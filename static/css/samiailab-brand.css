@@ -1,0 +1,299 @@
+/* Sámi AI Lab shared UI */
+
+:root {
+    --sal-yellow: #e1bc48;
+    --sal-yellow-light: #fdefce;
+    --sal-white: #fff;
+    --sal-gray-100: #f3f4f6;
+    --sal-gray-300: #d1d5db;
+    --sal-gray-400: #9ca3af;
+    --sal-gray-600: #4b5563;
+    --sal-gray-700: #374151;
+    --sal-gray-800: #1f2937;
+    --sal-gray-900: #111827;
+    --sal-black: #000;
+    --sal-max-width: 80rem;
+}
+
+/* Page */
+
+.sal-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: var(--sal-gray-100);
+    color: var(--sal-gray-900);
+    font-family: 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+.sal-main {
+    flex-grow: 1;
+}
+
+.sal-shell {
+    width: 100%;
+    max-width: var(--sal-max-width);
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+/* Header */
+
+.sal-header {
+    width: 100%;
+    background: var(--sal-yellow);
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -2px rgb(0 0 0 / .1);
+}
+
+.sal-header-row {
+    display: flex;
+    align-items: center;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.sal-header-language {
+    margin-left: auto;
+}
+
+.sal-header-title {
+    padding-bottom: 1.5rem;
+    text-align: center;
+}
+
+.sal-product-title {
+    color: var(--sal-black);
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 700;
+}
+
+/* Logo */
+
+.sal-logo {
+    width: 221px;
+    height: auto;
+    margin-inline-end: .5rem;
+}
+
+/* Language selector */
+
+.sal-language-select {
+    padding: .43rem 1rem;
+    border: 1px solid var(--sal-gray-300);
+    border-radius: .5rem;
+    background: var(--sal-white);
+    color: var(--sal-gray-900);
+    font-size: .875rem;
+    line-height: 1.25rem;
+    font-weight: 400;
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / .05);
+    cursor: pointer;
+}
+
+.sal-language-select:hover {
+    border-color: var(--sal-gray-400);
+}
+
+.sal-language-select:focus {
+    outline: none;
+    border-color: var(--sal-yellow);
+    box-shadow: 0 0 0 2px var(--sal-yellow-light);
+}
+
+/* Boxes */
+
+.sal-box {
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background: var(--sal-white);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / .1), 0 4px 6px -4px rgb(0 0 0 / .1);
+}
+
+@media (min-width: 768px) {
+    .sal-box {
+        padding: 2rem;
+    }
+}
+
+/* Buttons */
+
+.sal-button {
+    border: 0;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+}
+
+.sal-button-primary {
+    padding: 1rem 2rem;
+    border-radius: 9999px;
+    background: var(--sal-yellow);
+    color: var(--sal-white);
+    font-size: 1.125rem;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -2px rgb(0 0 0 / .1);
+}
+
+.sal-button-primary:hover {
+    background: var(--sal-yellow-light);
+    color: var(--sal-gray-900);
+}
+
+.sal-button-primary:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--sal-white), 0 0 0 4px var(--sal-yellow);
+}
+
+/* Links */
+
+.sal-link {
+    color: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    .sal-link {
+        text-decoration: none;
+    }
+
+    .sal-link:hover {
+        text-decoration: underline;
+    }
+}
+
+/* Footer */
+
+.sal-footer {
+    width: 100%;
+    margin-top: 2.5rem;
+    background: var(--sal-yellow);
+    color: var(--sal-gray-900);
+}
+
+.sal-footer-logo-row {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.sal-footer-grid {
+    display: grid;
+    gap: 2rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    font-size: 1.125rem;
+    line-height: 1.8;
+}
+
+@media (min-width: 768px) {
+    .sal-footer-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.sal-footer-heading {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 600;
+}
+
+.sal-footer-contact {
+    display: flex;
+    align-items: flex-start;
+    gap: .75rem;
+}
+
+.sal-footer-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: .125rem;
+    flex-shrink: 0;
+}
+
+.sal-footer-credit {
+    display: flex;
+    align-items: flex-start;
+    gap: .75rem;
+    padding-left: .75rem;
+}
+
+.sal-footer-credit-arrow {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+}
+
+.sal-footer-credit-title {
+    color: var(--sal-black);
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+}
+
+.sal-footer-bottom {
+    padding-bottom: .5rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+/* Popup */
+
+.sal-popup {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(0 0 0 / .5);
+}
+
+.sal-popup.hidden {
+    display: none;
+}
+
+.sal-popup-box {
+    position: relative;
+    width: 100%;
+    max-width: 32rem;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: 1.5rem;
+    border-radius: .75rem;
+    background: var(--sal-white);
+    color: var(--sal-gray-900);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / .1), 0 4px 6px -4px rgb(0 0 0 / .1);
+}
+
+.sal-popup-close {
+    position: absolute;
+    top: .75rem;
+    right: 1rem;
+    border: 0;
+    background: transparent;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+/* Shared focus */
+
+.sal-focusable:focus-visible {
+    outline: 2px solid var(--sal-yellow);
+    outline-offset: 2px;
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+    .sal-shell {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .sal-logo {
+        max-width: 55vw;
+    }
+}

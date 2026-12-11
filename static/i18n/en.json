@@ -1,0 +1,282 @@
+{
+  "title": "Sámi text editor",
+  "close": "Close",
+  "source": "Source",
+  "sources": "Sources",
+  "language": "Language",
+  "languages": {
+    "eng": "English",
+    "nor": "Norwegian",
+    "nob": "Norwegian Bokmål",
+    "nno": "Norwegian Nynorsk",
+    "fin": "Finnish",
+    "swe": "Swedish",
+    "rus": "Russian",
+    "lat": "Latin",
+    "sme": "Northern Sámi",
+    "sma": "Southern Sámi",
+    "smj": "Lule Sámi",
+    "smn": "Inari Sámi",
+    "sms": "Skolt Sámi",
+    "sjd": "Kildin Sámi",
+    "sje": "Pite Sámi",
+    "sju": "Ume Sámi"
+  },
+
+  "contact": "Contact",
+  "about": "About the service",
+  "aboutP1": "Feel free to contact us if you want to contribute, collaborate, or plan to use the service in a project.",
+  "aboutP2": "This is an experimental research prototype. Availability and performance of external language services may vary.",
+  "privacyNotice": "Text you write is automatically sent to an external service for spelling and grammar checking.",
+  "privacyLink": "Read more about how your text is processed.",
+  "faqLink": "Frequently asked questions.",
+  "credits": "Technology and resources",
+
+  "editorPlaceholder": "Write in Northern Sámi…",
+  "editorWord": "word",
+  "editorWords": "words",
+  "editorUndo": "Undo",
+  "editorRedo": "Redo",
+  "editorBold": "Bold",
+  "editorItalic": "Italic",
+  "editorClear": "Clear",
+
+  "editorChecking": "Checking…",
+  "editorChecked": "Checked",
+  "editorCheckUnavailable": "Grammar service unavailable",
+  "annotationSpelling": "Spelling",
+  "annotationGrammar": "Grammar",
+  "suggestionIgnore": "Ignore",
+  "suggestionWordInfo": "Word information",
+
+  "sidebarCollapse": "Collapse section",
+  "sidebarExpand": "Expand section",
+
+  "wordInfoTitle": "Word information",
+  "wordInfoLoading": "Loading word information…",
+  "wordInfoError": "Word information is unavailable.",
+  "wordInfoEmpty": "No word information found.",
+  "wordInfoMorphology": "Morphology",
+  "wordInfoAnalyses": "Analyses",
+  "wordInfoMeanings": "Meanings",
+  "wordInfoTerminology": "Terminology",
+  "wordInfoRecommended": "Recommended",
+  "wordInfoDefinition": "Definition",
+  "wordInfoLexicalUnavailable": "Dictionary and terminology information is unavailable.",
+  "wordInfoNoLexicalLanguage": "No dictionary or terminology information is available in this language.",
+
+  "providerNds": "Neahttadigisánit - morphology service",
+  "providerSatni": "Sátni - dictionary and terminology service",
+  "providerDivvun": "Divvun - spelling and grammar checker",
+  "providerGemini": "Gemini - AI-assisted contextual review",
+
+  "morphNoun": "noun",
+  "morphVerb": "verb",
+  "morphAdjective": "adjective",
+  "morphProperNoun": "proper noun",
+  "morphAgentNoun": "agent noun",
+  "morphAttributive": "attributive",
+  "morphIntransitive": "intransitive",
+  "morphTransitive": "transitive",
+
+  "morphSingular": "singular",
+  "morphDual": "dual",
+  "morphPlural": "plural",
+
+  "morphFirstPersonSingular": "first person singular",
+  "morphSecondPersonSingular": "second person singular",
+  "morphThirdPersonSingular": "third person singular",
+  "morphFirstPersonDual": "first person dual",
+  "morphSecondPersonDual": "second person dual",
+  "morphThirdPersonDual": "third person dual",
+  "morphFirstPersonPlural": "first person plural",
+  "morphSecondPersonPlural": "second person plural",
+  "morphThirdPersonPlural": "third person plural",
+
+  "morphNominative": "nominative",
+  "morphAccusative": "accusative",
+  "morphGenitive": "genitive",
+  "morphIllative": "illative",
+  "morphLocative": "locative",
+  "morphComitative": "comitative",
+  "morphEssive": "essive",
+
+  "morphIndicative": "indicative",
+  "morphConditional": "conditional",
+  "morphPotential": "potential",
+  "morphImperative": "imperative",
+  "morphPresent": "present",
+  "morphPast": "past",
+  "morphInfinitive": "infinitive",
+  "morphConnegative": "negation form",
+  "morphPresentParticiple": "present participle",
+  "morphPerfectParticiple": "perfect participle",
+
+  "morphPossessiveFirstPersonSingular": "first person singular possessive suffix",
+  "morphPossessiveThirdPersonSingular": "third person singular possessive suffix",
+  "morphCompoundSingularNominative": "compound form, singular nominative",
+  "morphCompoundSingularGenitive": "compound form, singular genitive",
+  "morphFocusBa": "focus particle -ba",
+  "morphFemaleName": "female name",
+  "morphMaleName": "male name",
+
+  "contextPreviewButton": "Open AI review",
+  "contextPreviewTitle": "Contextual review",
+  "contextPreviewDisclaimer": "Review sends the displayed text to an external AI service. Do not submit confidential, personal or culturally restricted text. No changes are applied automatically.",
+  "contextPreviewSelected": "Selected text",
+  "contextPreviewParagraph": "Current paragraph",
+  "contextPreviewNoText": "Write or select text to review.",
+  "contextPreviewTooLong": "Select up to 1,000 characters for AI review.",
+  "contextPreviewRussianNotice": "Russian AI explanations are not yet supported. English will be used.",
+
+  "contextReviewRun": "Review with AI",
+  "contextReviewLoading": "Reviewing text…",
+  "contextReviewApply": "Apply correction",
+  "contextReviewApplyAll": "Apply all available corrections ({count})",
+  "contextReviewAllApplied": "All suggested corrections have been applied.",
+  "contextReviewCannotApply": "This correction cannot be applied safely. Edit the text manually.",
+  "contextReviewNoIssues": "No issues reported. This does not guarantee the text is correct.",
+  "contextReviewLocked": "AI review is locked. Unlock the local browser session first.",
+  "contextReviewLimit": "The development review quota has been reached.",
+  "contextReviewUnavailable": "Contextual review is currently unavailable.",
+  "contextReviewLanguageChanged": "The interface language changed. Review again to receive explanations in the selected language.",
+
+  "contextPreviewGrammar": "Grammar",
+  "contextPreviewSpelling": "Spelling",
+  "contextReviewWordChoice": "Word choice",
+  "contextReviewOther": "Other",
+  "contextReviewWarning": "AI-generated suggestions may be incorrect. Review them carefully before making changes.",
+
+  "privacy": {
+    "title": "Data processing and privacy",
+    "sections": [
+      {
+        "title": "About this research prototype",
+        "paragraphs": [
+          "Elle is a browser-based writing environment for Northern Sámi. The current version provides text editing, spelling and grammar checking, word information and optional AI-assisted review. Transcription and translation are not yet available.",
+          "When you run the project on your own computer, its Flask application serves the editor locally. However, some features contact external services over the internet."
+        ]
+      },
+      {
+        "title": "Before entering text",
+        "paragraphs": [
+          "The editor automatically sends changed paragraphs to an external service for spelling and grammar checking. Other features also send text or individual words to external services when you use them. Do not enter confidential, personal or culturally restricted material unless you have confirmed that the relevant services and their data-processing practices are suitable. We recommend using non-sensitive, approved sample texts when experimenting with the editor."
+        ]
+      },
+      {
+        "title": "Who is responsible for a local installation?",
+        "paragraphs": [
+          "Anyone running their own local copy of Elle is responsible for how they configure and use it, including any external API credentials. External service providers have their own responsibilities and terms of use. This information describes how the current application works, but it is not a complete institutional privacy notice."
+        ]
+      }
+    ],
+    "detailTitle": "How the current application processes information",
+    "details": [
+      {
+        "title": "Text editing and local storage",
+        "paragraphs": [
+          "Your text remains in the browser editor while you work. The current version does not provide user accounts, document uploads or cloud document storage. It saves your selected interface language and preferred Word Information language in your browser's local storage, but it does not use this storage to save your document.",
+          "Your browser, development tools and local server may create additional records, such as access or error logs. Closing the page does not necessarily remove information stored by your browser, computer or external services."
+        ]
+      },
+      {
+        "title": "Automatic spelling and grammar checking",
+        "paragraphs": [
+          "When you edit text, Elle automatically sends changed paragraphs through your local Flask server to the external Divvun spelling and grammar checking service. As you continue writing, most of your document may eventually be sent for checking. Recent checking results may also be temporarily cached in your browser's memory."
+        ]
+      },
+      {
+        "title": "Word Information",
+        "paragraphs": [
+          "When you inspect a word or a suggested correction, Elle contacts Neahttadigisánit (NDS) and Sátni through its local backend. These services provide information such as morphological analyses, dictionary meanings and terminology."
+        ]
+      },
+      {
+        "title": "AI-assisted contextual review",
+        "paragraphs": [
+          "AI Review is optional and only runs when you select “Review with AI”. To use it, you must enable local development access and configure a Gemini API key. The current version sends the selected text or paragraph to Google's Gemini API, together with relevant language information collected from Divvun and NDS.",
+          "AI-generated suggestions are not always correct. The editor displays proposed corrections for you to review and does not apply them without your approval. Gemini API requests may also incur charges, depending on your account and its billing settings."
+        ]
+      },
+      {
+        "title": "External resources and retention",
+        "paragraphs": [
+          "Elle also loads some frontend resources from external websites, including esm.sh, Google Fonts and the Tailwind CSS CDN. These services may receive technical connection information when the page loads.",
+          "Elle does not control how Divvun, NDS, Sátni, Google or other external providers collect, store or use the information they receive. Before working with real or sensitive material, review the current privacy policies and terms of the relevant services. We cannot guarantee that external providers retain no data."
+        ]
+      },
+      {
+        "title": "Questions about this project",
+        "paragraphs": [
+          "If you have questions about Elle, please use the project contact details in the footer. For privacy questions concerning a locally installed copy or an external service, contact the relevant operator or consult its published policies."
+        ]
+      }
+    ]
+  },
+
+  "faq": [
+    {
+      "t": "Frequently asked questions"
+    },
+    {
+      "q": "What is this service?",
+      "a": "Elle is an experimental browser-based writing environment that brings several Northern Sámi language technologies together in one interface. The current version is a research prototype, not a publicly hosted writing service."
+    },
+    {
+      "q": "Which languages are supported?",
+      "a": "The current version focuses on writing and checking Northern Sámi. The interface offers Northern Sámi, Norwegian, Finnish, Russian and English, although some translations and AI explanation languages are incomplete. Other Sámi writing languages are not yet supported."
+    },
+    {
+      "q": "What can I do with the current version?",
+      "a": "You can write and format Northern Sámi text, check spelling and grammar, explore suggested corrections, look up word information and request AI-assisted contextual review. Transcription, translation and document-saving features are not included yet."
+    },
+    {
+      "q": "How does spelling and grammar checking work?",
+      "a": "As you write, Elle automatically sends changed paragraphs through the local Flask backend to the external Divvun spelling and grammar checking service. Possible errors are highlighted in the editor, and you can choose whether to apply the suggested corrections."
+    },
+    {
+      "q": "What is Word Information?",
+      "a": "Word Information combines morphological analyses from Neahttadigisánit (NDS) with dictionary meanings and terminology from Sátni. You can also use it to explore suggested corrections before deciding whether to apply them."
+    },
+    {
+      "q": "What does AI Review do?",
+      "a": "When you select “Review with AI”, Elle sends the selected text or current paragraph to Gemini, together with relevant information from Divvun and NDS. Gemini suggests possible corrections and provides explanations. You can review these suggestions and decide which changes, if any, to apply."
+    },
+    {
+      "q": "Why is AI Review locked?",
+      "a": "AI Review is currently restricted to local development and testing. To use it, you must enable the feature, unlock it in your browser and configure a valid Gemini API key on your local backend. The number of requests may also be limited during testing."
+    },
+    {
+      "q": "Do I need my own API key?",
+      "a": "You need a Gemini API key to use AI Review in your local installation. The editor's basic writing features and existing language services do not require a Gemini key. Gemini requests may incur charges, and you are responsible for following the provider's applicable terms."
+    },
+    {
+      "q": "Does Elle save my documents?",
+      "a": "No. The current version does not include document saving or user accounts. Your text remains in the browser while you work, but it is not automatically saved as a document. The browser only stores your interface language and preferred Word Information language. Remember to copy any text you want to keep into another document before closing the editor."
+    },
+    {
+      "q": "Is my text sent to external services?",
+      "a": "Yes. Elle automatically sends changed paragraphs to Divvun for spelling and grammar checking. Word Information contacts NDS and Sátni when you inspect words, and optional AI Review sends text and supporting linguistic information to Google's Gemini API. You can find more information under Data processing and privacy."
+    },
+    {
+      "q": "Can I enter confidential or culturally restricted material?",
+      "a": "We do not recommend using this research prototype for confidential or culturally restricted material unless the responsible person or organisation has assessed and approved the relevant external data processing. For initial experiments, use invented or otherwise approved non-sensitive texts."
+    },
+    {
+      "q": "Does the editor work without an internet connection?",
+      "a": "Not fully. The current version depends on external language services and loads some libraries and fonts from third-party websites. An internet connection is therefore required for normal use."
+    },
+    {
+      "q": "Can I transcribe speech or translate text?",
+      "a": "Not yet. Speech transcription, translation and several other language features are being considered for future versions."
+    },
+    {
+      "q": "Are the suggested corrections always correct?",
+      "a": "No. Both Divvun and Gemini can overlook errors or suggest changes that are not appropriate for the context. Morphological and dictionary information can help you understand different word forms, but it cannot always determine which one is correct in a particular sentence. Always review suggested corrections before applying them."
+    },
+    {
+      "q": "Who is responsible for a copy I run locally?",
+      "a": "Elle is developed within the Sámi AI Lab project. If you install and run your own copy, you or your organisation are responsible for configuring and operating it, including access to external APIs. You can find the project's contact details in the footer."
+    }
+  ]
+}

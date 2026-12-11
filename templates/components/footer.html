@@ -1,0 +1,78 @@
+<footer class="sal-footer">
+
+    <!-- Logo Row -->
+    <div class="sal-shell sal-footer-logo-row">
+        <a href="{{ brand.institution_url }}" target="_blank" rel="noopener">
+            <img src="{{ url_for('static', filename='images/sa-logo-nordsamisk.png') }}" alt="Sámi Allaskuvla logo" class="sal-logo">
+        </a>
+    </div>
+
+    <!-- Text Columns -->
+    <div class="sal-shell sal-footer-grid">
+
+        <!-- Contact -->
+        <div class="space-y-3">
+            <h2 id="footerContact" data-i18n="contact" class="sal-footer-heading">Contact</h2>
+
+            <div class="sal-footer-contact">
+                <img src="{{ url_for('static', filename='icons/icon-email.svg') }}" class="sal-footer-icon" alt="">
+
+                <div class="flex flex-col">
+                    <span class="font-bold">{{ brand.contact_name }}</span>
+                    <a href="mailto:{{ brand.contact_email }}" class="sal-link">{{ brand.contact_email }}</a>
+                </div>
+            </div>
+
+            <div class="sal-footer-contact">
+                <img src="{{ url_for('static', filename='icons/icon_pin.svg') }}" class="sal-footer-icon" alt="">
+
+                <div>
+                    {% for line in brand.address %}
+                    <div>{{ line }}</div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            {% if brand.show_sami_made_logo %}
+            <div class="sal-footer-contact">
+                <a href="https://samitrademarks.com/om-sami-made/" target="_blank" rel="noopener">
+                    <img src="{{ url_for('static', filename='images/Sami-made-logo.png') }}" alt="Sámi Made logo" class="sal-logo">
+                </a>
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- Service Notice -->
+        <div class="leading-relaxed">
+            <h2 id="footerAbout" data-i18n="about" class="sal-footer-heading">About</h2>
+
+            <p id="footerAboutP1" data-i18n="aboutP1"></p>
+            <p id="footerAboutP2" data-i18n="aboutP2" class="mt-2"></p>
+
+            <p class="mt-2">
+                <span id="footerPrivacyNotice" data-i18n="privacyNotice"></span>
+                <span id="footerPrivacyLink" data-open="privacy" data-i18n="privacyLink" class="sal-link"></span>
+            </p>
+
+            <p class="mt-2">
+                <span id="faqLink" data-open="faq" data-i18n="faqLink" class="sal-link"></span>
+            </p>
+        </div>
+
+        <!-- Credits -->
+        {% include "components/project_credits.html" %}
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="sal-shell sal-footer-bottom">
+        <img src="{{ url_for('static', filename='images/building-schema.svg') }}" alt="">
+
+        <em>
+            <a href="{{ brand.organization_url }}" class="sal-link" target="_blank" rel="noopener">{{ brand.organization_name }}</a>
+            -
+            <a href="{{ brand.license_url }}" class="sal-link" target="_blank" rel="noopener">{{ brand.license_name }}</a>
+        </em>
+    </div>
+
+</footer>

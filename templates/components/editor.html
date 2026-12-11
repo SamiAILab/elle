@@ -1,0 +1,165 @@
+<!-- Editor workspace -->
+<div class="editor-workspace">
+
+    <!-- Editor -->
+    <section class="sal-box editor-shell">
+        <div class="editor-toolbar">
+            <div class="editor-toolbar-group">
+                <button type="button" id="editorUndo" class="editor-toolbar-button" data-i18n-title="editorUndo">
+                    <span aria-hidden="true">↶</span>
+                    <span class="sr-only" data-i18n="editorUndo"></span>
+                </button>
+
+                <button type="button" id="editorRedo" class="editor-toolbar-button" data-i18n-title="editorRedo">
+                    <span aria-hidden="true">↷</span>
+                    <span class="sr-only" data-i18n="editorRedo"></span>
+                </button>
+            </div>
+
+            <div class="editor-toolbar-divider"></div>
+
+            <div class="editor-toolbar-group">
+                <button type="button" id="editorBold" class="editor-toolbar-button font-bold" data-i18n-title="editorBold">
+                    <span aria-hidden="true">B</span>
+                    <span class="sr-only" data-i18n="editorBold"></span>
+                </button>
+
+                <button type="button" id="editorItalic" class="editor-toolbar-button italic" data-i18n-title="editorItalic">
+                    <span aria-hidden="true">I</span>
+                    <span class="sr-only" data-i18n="editorItalic"></span>
+                </button>
+            </div>
+
+            <div class="ml-auto flex items-center gap-2">
+                <button type="button" id="editorContextPreview" class="editor-toolbar-button"
+                        data-i18n-title="contextPreviewButton"
+                        aria-controls="editorContextPanel"
+                        aria-expanded="false">
+                    <span aria-hidden="true">AI</span>
+                    <span class="sr-only" data-i18n="contextPreviewButton"></span>
+                </button>
+                <button type="button" id="editorClear" class="editor-toolbar-button" data-i18n="editorClear"></button>
+            </div>
+        </div>
+
+        <div id="editor"></div>
+
+        <div class="editor-status">
+            <span data-i18n-language="sme"></span>
+            <span id="editorCheckStatus" class="editor-check-status"></span>
+            <span id="editorWordCount"></span>
+        </div>
+    </section>
+
+    <!-- Information sidebar -->
+    <div class="editor-workspace-sidebar">
+
+        <!-- Contextual Review Preview -->
+        <aside id="editorContextPanel" class="sal-box editor-context-panel hidden" aria-labelledby="editorContextTitle">
+            <div class="word-info-header">
+                <div>
+                    <h2 id="editorContextTitle" class="word-info-title" data-i18n="contextPreviewTitle"></h2>
+                    <p class="word-info-tags" data-i18n="contextPreviewDisclaimer"></p>
+                </div>
+
+                <div class="editor-sidebar-actions">
+                    <button type="button" id="editorContextCollapse" class="word-info-close" aria-expanded="true">−</button>
+
+                    <button type="button" id="editorContextClose" class="word-info-close" data-i18n-title="close">
+                        <span aria-hidden="true">&times;</span>
+                        <span class="sr-only" data-i18n="close"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="word-info-section">
+                <div id="editorContextScope" class="word-info-label"></div>
+                <p id="editorContextText" class="editor-context-text"></p>
+            </div>
+
+            <div class="word-info-section">
+                <button type="button" id="editorContextRun" class="editor-suggestion-choice" data-i18n="contextReviewRun"></button>
+            </div>
+            <div id="editorContextStatus" class="word-info-state" role="status"></div>
+            <div id="editorContextIssues" class="word-info-entries"></div>
+            <div id="editorContextSource" class="word-info-source hidden">
+                <span data-i18n="source"></span>: <span id="editorContextProvider"></span>
+            </div>
+
+            <p id="editorContextWarning" class="word-info-state hidden" data-i18n="contextReviewWarning"></p>
+        </aside>
+
+        <!-- Word Information -->
+        <aside id="wordInfoPanel" class="sal-box word-info-panel hidden">
+            <div class="word-info-header">
+                <div>
+                    <div class="word-info-title" data-i18n="wordInfoTitle"></div>
+                    <h2 id="wordInfoWord" class="word-info-word"></h2>
+                </div>
+
+                <div class="editor-sidebar-actions">
+                    <button type="button" id="wordInfoCollapse" class="word-info-close" aria-expanded="true">−</button>
+
+                    <button type="button" id="wordInfoClose" class="word-info-close">
+                        <span aria-hidden="true">&times;</span>
+                        <span class="sr-only" data-i18n="close"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div id="wordInfoLoading" class="word-info-state hidden" data-i18n="wordInfoLoading"></div>
+            <div id="wordInfoError" class="word-info-state word-info-error hidden" data-i18n="wordInfoError"></div>
+            <div id="wordInfoEmpty" class="word-info-state hidden" data-i18n="wordInfoEmpty"></div>
+
+            <div id="wordInfoContent" class="hidden">
+                <div id="wordInfoMorphologySection" class="word-info-section">
+                    <div class="word-info-label" data-i18n="wordInfoMorphology"></div>
+                    <div id="wordInfoAnalyses" class="word-info-analyses"></div>
+                </div>
+
+                <div id="wordInfoLanguageRow" class="word-info-language-row hidden">
+                    <label for="wordInfoLanguage" class="word-info-label" data-i18n="language"></label>
+                    <select id="wordInfoLanguage" class="word-info-language"></select>
+                </div>
+
+                <div id="wordInfoLexicalWarning" class="word-info-state word-info-error hidden" data-i18n="wordInfoLexicalUnavailable"></div>
+
+                <div id="wordInfoMeaningsSection" class="word-info-section hidden">
+                    <div class="word-info-label" data-i18n="wordInfoMeanings"></div>
+                    <div id="wordInfoMeanings" class="word-info-entries"></div>
+                </div>
+
+                <div id="wordInfoTerminologySection" class="word-info-section hidden">
+                    <div class="word-info-label" data-i18n="wordInfoTerminology"></div>
+                    <div id="wordInfoTerminology" class="word-info-entries"></div>
+                </div>
+
+                <div id="wordInfoLexicalEmpty" class="word-info-state hidden" data-i18n="wordInfoNoLexicalLanguage"></div>
+
+                <div class="word-info-source">
+                    <span data-i18n="sources"></span>:
+                    <span id="wordInfoProviders"></span>
+                </div>
+            </div>
+        </aside>
+     </div>
+</div>
+
+<!-- Suggestion Popup -->
+<div id="editorSuggestion" class="editor-suggestion-popup hidden">
+    <button type="button" id="editorSuggestionClose" class="editor-suggestion-close">
+        <span aria-hidden="true">&times;</span>
+        <span class="sr-only" data-i18n="close"></span>
+    </button>
+
+    <div id="editorSuggestionType" class="editor-suggestion-type"></div>
+    <div id="editorSuggestionOriginal" class="editor-suggestion-original"></div>
+    <div id="editorSuggestionMessage" class="editor-suggestion-message"></div>
+    <div id="editorSuggestionChoices" class="editor-suggestion-choices"></div>
+
+    <button type="button" id="editorSuggestionIgnore" class="editor-suggestion-ignore" data-i18n="suggestionIgnore"></button>
+
+    <div id="editorSuggestionSource" class="word-info-source hidden">
+        <span data-i18n="source"></span>: <span id="editorSuggestionProvider"></span>
+    </div>
+</div>
